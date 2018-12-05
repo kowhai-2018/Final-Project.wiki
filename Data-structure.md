@@ -26,6 +26,12 @@ user_id | date | activity_id | rating | detail
 --------| -----|-------------|--------|-------- 
 1       |05122018| 3         | 3      | "not much exercise"
 
+### (stretch) Journal
+user_id | date | JournalEntry 
+--------| -----|-------------
+1       |05122018| "today was a difficult day..."        
+
+
 ### Rating
 id     | rating |
 -------|--------|
