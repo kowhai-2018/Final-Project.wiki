@@ -14,4 +14,11 @@
 
 - Colours
 [Canva](https://www.canva.com/learn/100-color-combinations/)
+
+- [ ]  React
+- [ ]  React-Router-Dom
+- [ ]  Express
+- [ ]  Knex
+- [ ]  Superagent
+- [ ]  Semantic-UI
  
