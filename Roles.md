@@ -10,6 +10,8 @@ Monday    | Maya | Carel | Kiri
 Tuesday   | Allie| Alina | Jeremy   
 Wednesday | Kiri | Chris | Dani       
 
+* No seafood 
+
 
 
 
