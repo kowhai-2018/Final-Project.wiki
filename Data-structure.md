@@ -25,7 +25,7 @@ id |user_id | date
 id | log_id | activity_id | rating | detail |
 ---|--------|-------------|--------|--------|
 1  | 1      |  1          | 4      |        |
-2  | 1      | 3          | 2      | "I ate all day" |
+2  | 1      | 3          | 2      | "I ate chips all day" |
 
 
 ### (stretch) Journal
