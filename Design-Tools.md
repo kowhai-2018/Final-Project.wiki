@@ -1,12 +1,12 @@
 **Prototyping/Design Tools**
-Figma  - https://www.figma.com/ 
-Framer  - https://framer.com/ 
+* Figma  - https://www.figma.com/ 
+* Framer  - https://framer.com/ 
 
 **Illustrations** 
-Undraw - https://undraw.co
+* Undraw - https://undraw.co
 
 **Semantic-UI Theme Starting Points**
-http://semantic-ui-forest.com/themes/
+* http://semantic-ui-forest.com/themes/
 
 **Inspiration Sites**
-Muzli - https://muz.li
+* Muzli - https://muz.li
