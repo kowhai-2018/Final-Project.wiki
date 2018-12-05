@@ -38,6 +38,7 @@
 - Monthly view
 - Zoom in / Zoom out 
 - Calculate average rating of each activity for the week/month
+- Algorithm to analyse the data 
 
 ### Card
 
