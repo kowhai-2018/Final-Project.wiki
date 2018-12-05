@@ -5,40 +5,32 @@ id | name | email | hash
 ---|------|-------|-----
 
 
-### Cards
-user_id | date | exercise | drugs |
---------|------|----------|-------|
-1    |05122018 | 5        | 3     |
-
-OR
-
 
 ### Activities
-id | activity | icon 1 | icon 2 | icon 3 | icon 4 | icon 5 |
+
+id | name | icon 1 | icon 2 | icon 3 | icon 4 | icon 5 |
 ---|----------|--------|--------|--------|--------|--------|
 1  | exercise |iconex1 |iconex2 |iconex3 | iconex4| iconex5|
 2 | meditation|iconex1 |iconex2 |iconex3 | iconex4| iconex5|
 3 | more activities| iconex1 |iconex2 |iconex3 | iconex4| iconex5|
 
 
-### Log
-user_id | date | activity_id | rating | detail
---------| -----|-------------|--------|-------- 
-1       |05122018| 3         | 3      | "not much exercise"
+### Logs
+id |user_id | date 
+---|--------| -----
+1  |1       |05122018
+
+
+### Ratings
+id | log_id | activity_id | rating | detail |
+---|--------|-------------|--------|--------|
+1  | 1      |  1          | 4      |        |
+2  | 1      | 3          | 2      | "I ate all day" |
+
 
 ### (stretch) Journal
 user_id | date | JournalEntry 
 --------| -----|-------------
 1       |05122018| "today was a difficult day..."        
-
-
-### Rating
-id     | rating |
--------|--------|
-1      |'bad'   |
-2      |'meh'   |
-3      |'OK'    |
-4      |'good'  |
-5      |'great' |
 
 
