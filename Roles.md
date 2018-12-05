@@ -1,7 +1,8 @@
 ## Roles
-    Day  |  PR  | snack/fun | timekeeper/PR 
-----------|------|-----|------------
-Thursday  |Chris | Alina | Kiri     
+
+Day  |  PR  | snack fun | timekeeper PR
+----------|------|----------|------------ 
+Thursday  | Chris | Alina | Kiri 
 Friday    | Dani | Chris | Allie     
 Saturday  | Alina | Carel| Maya     
 Sunday    | Carl | Allie | Jeremy   
