@@ -1,6 +1,6 @@
 ## Roles
 
-Day  |  PR  | snack/fun | timekeeper/PR
+Day      |  PR  | Snack / Fun | Timekeeper / PR
 ----------|------|----------|------------ 
 Thursday  | Chris | Alina | Kiri 
 Friday    | Dani | Chris | Allie     
