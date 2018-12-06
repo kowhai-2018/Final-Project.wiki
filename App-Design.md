@@ -4,12 +4,12 @@
 
 # Layout proof
 
-[![proof.png](https://i.postimg.cc/904tDxTF/proof.png)](https://postimg.cc/xN2b73tW)
+[![update1.png](https://i.postimg.cc/Znb5bL77/update1.png)](https://postimg.cc/MMLSt18V)
 
 
 <details><summary>View older proofs</summary>
 
-[![update1.png](https://i.postimg.cc/Znb5bL77/update1.png)](https://postimg.cc/MMLSt18V)
+[![proof.png](https://i.postimg.cc/904tDxTF/proof.png)](https://postimg.cc/xN2b73tW)
 
 </details>
 
