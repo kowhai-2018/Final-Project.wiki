@@ -5,8 +5,7 @@
 - Date
 - Activity cards
 - Save button
-- Add new Card
-- Delete card (maybe in each card?)
+
 
 ### Card
 - Activity name
@@ -40,6 +39,9 @@
 - Calculate average rating of each activity for the week/month
 - Algorithm to analyse the data 
 
-### Card
+### CardList 
+- Let user to select activities
+- Add new Card
+- Delete card (maybe in each card?)
 
 
