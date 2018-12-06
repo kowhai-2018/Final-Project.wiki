@@ -1,6 +1,59 @@
-Service Workers
 
-Manifest
+
+##Manifest
+
+current manifest:
+[MDN Manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest)
+```
+{
+  "name": "How You doin'?",
+  "short_name": "Mood",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "orientation": "portrait", 
+  "background_color": "#AEBD38",
+  "description": "Journal your mental state of mind",
+  "icons": [{
+    "src": "images/touch/icon48.png",
+    "sizes": "48x48",
+    "type": "image/png"
+  }, {
+    "src": "images/touch/icon72.png",
+    "sizes": "72x72",
+    "type": "image/png"
+  }, {
+    "src": "images/touch/icon96.png",
+    "sizes": "96x96",
+    "type": "image/png"
+  }, {
+    "src": "images/touch/icon128.png",
+    "sizes": "128x128",
+    "type": "image/png"
+  }, {
+    "src": "images/touch/icon144.png",
+    "sizes": "144x144",
+    "type": "image/png"
+  },{
+    "src": "images/touch/icon168.png",
+    "sizes": "168x168",
+    "type": "image/png"
+  }, {
+    "src": "images/touch/icon192.png",
+    "sizes": "192x192",
+    "type": "image/png"
+  }]
+}
+```
+
+Multiple icons will need to be created in order to cater for multiple devices. 
+Handy site you can easily resize svg -> png - https://ezgif.com/
+
+Troubleshooting the Manifest:
+Chrome => Inspector => Application
+Also if there are any issues these will be shown in the console of the browser.
+
+
+##Service Workers:
 
 What data to cache and why
 
