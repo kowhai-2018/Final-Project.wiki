@@ -1,7 +1,7 @@
 
 
 ## Live 
-**Master branch **(unlinked) - auto deploy from Heroku - Waiting for final name
+**Master branch** (unlinked) - auto deploy from Heroku - Waiting for final name
 
 **PWA branch** - Test environment - Auto deploys to https://kowhai-fp.herokuapp.com/
 
