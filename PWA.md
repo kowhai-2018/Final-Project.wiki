@@ -1,9 +1,23 @@
 
 
 ## Live 
+
 **Master branch** (unlinked) - auto deploy from Heroku - Waiting for final name
 
 **PWA branch** - Test environment - Auto deploys to https://kowhai-fp.herokuapp.com/
+
+HTTPS is being enforced by using the module `heroku-ssl-redirect` 
+Resource: https://medium.com/@seunghunsunmoonlee/how-to-enforce-https-redirect-http-to-https-on-heroku-deployed-apps-a87a653ba61e
+
+```
+//SERVER.js
+const sslRedirect = require(‘heroku-ssl-redirect’)
+const server = express()
+server.use(sslRedirect())
+```
+
+
+
 
 
 ## Manifest
