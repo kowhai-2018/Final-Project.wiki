@@ -1,5 +1,10 @@
 
 
+## Live 
+Master branch (unlinked) - auto deploy from Heroku - Waiting for final name
+PWA branch - Test environment - Auto deploys to https://kowhai-fp.herokuapp.com/
+
+
 ## Manifest
 [MDN Manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest)
 
@@ -57,4 +62,5 @@ Also if there are any issues these will be shown in the console of the browser.
 ## Service Workers:
 
 What data to cache and why
+
 
