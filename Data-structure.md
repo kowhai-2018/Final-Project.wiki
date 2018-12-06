@@ -15,7 +15,7 @@ id | name | icon |
 3 | more activities| icon |
 
 
-### Date
+### Dates
 id |user_id | date 
 ---|--------| -----
 1  |1       |05122018
