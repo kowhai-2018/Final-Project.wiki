@@ -1,9 +1,10 @@
 
 
 ## Manifest
+[MDN Manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest)
+
 
 current manifest:
-[MDN Manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest)
 ```
 {
   "name": "How You doin'?",
@@ -44,11 +45,11 @@ current manifest:
   }]
 }
 ```
+**Icons**
+Multiple icons will need to be created in order to cater for multiple devices. These need to be stored in a public location.
+_Handy site you can easily resize svg -> png - https://ezgif.com/_
 
-Multiple icons will need to be created in order to cater for multiple devices. 
-Handy site you can easily resize svg -> png - https://ezgif.com/
-
-Troubleshooting the Manifest:
+**Troubleshooting the Manifest:**
 Chrome => Inspector => Application
 Also if there are any issues these will be shown in the console of the browser.
 
