@@ -2,7 +2,16 @@
 
 [![option1.png](https://i.postimg.cc/XvWC8Bkc/option1.png)](https://postimg.cc/NKNFGMV5)
 
+# Layout proof
+
 [![proof.png](https://i.postimg.cc/904tDxTF/proof.png)](https://postimg.cc/xN2b73tW)
+
+
+<details><summary>View older proofs</summary>
+
+[![update1.png](https://i.postimg.cc/Znb5bL77/update1.png)](https://postimg.cc/MMLSt18V)
+
+</details>
 
 # Icons
 
