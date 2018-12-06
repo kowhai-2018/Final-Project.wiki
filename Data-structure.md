@@ -8,21 +8,21 @@ id | name | email | hash
 
 ### Activities
 
-id | name | icon 1 | icon 2 | icon 3 | icon 4 | icon 5 |
----|----------|--------|--------|--------|--------|--------|
-1  | exercise |iconex1 |iconex2 |iconex3 | iconex4| iconex5|
-2 | meditation|iconex1 |iconex2 |iconex3 | iconex4| iconex5|
-3 | more activities| iconex1 |iconex2 |iconex3 | iconex4| iconex5|
+id | name | icon | 
+---|----------|-----|
+1  | exercise |icon |
+2 | meditation|icon |
+3 | more activities| icon |
 
 
-### Logs
+### Date
 id |user_id | date 
 ---|--------| -----
 1  |1       |05122018
 
 
-### Ratings
-id | log_id | activity_id | rating | detail |
+### CardData
+id | date_id | activity_id | rating | log |
 ---|--------|-------------|--------|--------|
 1  | 1      |  1          | 4      |        |
 2  | 1      | 3          | 2      | "I ate chips all day" |
