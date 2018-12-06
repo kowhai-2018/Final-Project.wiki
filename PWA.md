@@ -1,6 +1,6 @@
 
 
-##Manifest
+## Manifest
 
 current manifest:
 [MDN Manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest)
@@ -53,7 +53,7 @@ Chrome => Inspector => Application
 Also if there are any issues these will be shown in the console of the browser.
 
 
-##Service Workers:
+## Service Workers:
 
 What data to cache and why
 
