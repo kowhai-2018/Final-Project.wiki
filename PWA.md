@@ -18,7 +18,10 @@ server.use(sslRedirect())
 
 
 
-
+## POSTGRES DB settings (WIP)
+https://gist.github.com/laurenfazah/e0b0033cdc40a313d4710cc04e654556
+https://devcenter.heroku.com/articles/heroku-postgresql#provisioning-heroku-postgres
+https://devcenter.heroku.com/articles/sqlite3
 
 ## Manifest
 [MDN Manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest)
