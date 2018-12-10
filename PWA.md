@@ -81,4 +81,7 @@ Also if there are any issues these will be shown in the console of the browser.
 
 What data to cache and why
 
-
+## To CLEAR the database (or any time changes are made to the tables) add the following line to Heroku start script:
+```
+yarn knex migrate:latest && yarn knex seed:run
+```
