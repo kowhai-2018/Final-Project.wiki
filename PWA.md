@@ -24,12 +24,15 @@ https://devcenter.heroku.com/articles/heroku-postgresql#provisioning-heroku-post
 https://devcenter.heroku.com/articles/sqlite3
 
 Commands to browse the DB:
+
 **Connect to DB:**
-heroku pg:psql -a kowhai-fp
+`heroku pg:psql -a kowhai-fp`
+
 **review data in table**
-select * from "tableName"
+`select * from "tableName"`
+
 **delete data from table**
-delete from "tableName" 
+`delete from "tableName" `
 
 
 ## Manifest
