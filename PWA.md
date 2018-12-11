@@ -23,6 +23,15 @@ https://gist.github.com/laurenfazah/e0b0033cdc40a313d4710cc04e654556
 https://devcenter.heroku.com/articles/heroku-postgresql#provisioning-heroku-postgres
 https://devcenter.heroku.com/articles/sqlite3
 
+Commands to browse the DB:
+**Connect to DB:**
+heroku pg:psql -a kowhai-fp
+**review data in table**
+select * from "tableName"
+**delete data from table**
+delete from "tableName" 
+
+
 ## Manifest
 [MDN Manifest](https://developer.mozilla.org/en-US/docs/Web/Manifest)
 
